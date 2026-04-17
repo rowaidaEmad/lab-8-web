@@ -1,4 +1,4 @@
-const MOCK_SERVER_URL = "https://2ed0ede1-ed65-4a97-870c-896daa36b457.mock.pstmn.io";
+const MOCK_SERVER_URL = "http://localhost:3000";
 
 export const getAllPosts = async () => {
   // TODO:
